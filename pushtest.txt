@@ -1,2 +1,2 @@
 pushtest.txtのテキスト内容
-addtest
+test_branch
