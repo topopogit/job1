@@ -1,1 +1,1 @@
-pushtest02
+pushtest02.txtのテキスト内容

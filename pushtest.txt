@@ -1,1 +1,1 @@
-pushtest01Revise
+pushtest.txtのテキスト内容
