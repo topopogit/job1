@@ -1,1 +1,2 @@
 pushtest.txtのテキスト内容
+addtest
